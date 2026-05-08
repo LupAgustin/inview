@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.turbo/
+dist/
+build/
+.expo/
+.expo-shared/
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.production
+apps/web/.env
+apps/web/.env.local
+apps/mobile/.env
+apps/mobile/.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+apps/web/dist/
+
+# Expo
+apps/mobile/.expo/
+apps/mobile/ios/
+apps/mobile/android/
+
+# Supabase local temp files
+supabase/.temp/
+supabase/.branches/
+
+

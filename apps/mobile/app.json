@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "InView",
+    "slug": "inview",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "inview",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a4d"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.inview.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "InView uses the camera to capture 360° panoramas of your property.",
+        "NSPhotoLibraryUsageDescription": "InView accesses your photo library to upload panorama images.",
+        "NSMotionUsageDescription": "InView uses motion sensors for gyroscope-based panorama navigation."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a4d"
+      },
+      "package": "com.inview.app",
+      "permissions": ["android.permission.CAMERA", "android.permission.READ_EXTERNAL_STORAGE"]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "InView uses the camera to capture 360° panoramas."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "InView accesses your photos to upload panoramas."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
